@@ -1,1 +1,279 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><link rel="stylesheet" href="/zn-test/assets/style/style.css"/><link rel="apple-touch-icon" sizes="180x180" href="/zn-test/assets/static/favicon/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/zn-test/assets/static/favicon/favicon-32x32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/zn-test/assets/static/favicon/favicon-16x16.png"/><script src="/zn-test/assets/script/script.js" defer></script><title>Helloworld</title></head><body><header class="app__header"><div class="container"><div class="app__header__inner"><div class="app__header__item"><div class="app__header__brand"><div class="app__header__logo app__header__logo--compact"><svg class="logo" tabindex="-1"><use href="/zn-test/assets/static/img/logo-compact.svg#self" tabIndex="-1"></use></svg></div></div></div><div class="app__header__item"><h1 class="app__header__title">Настройки</h1></div><div class="app__header__item"><div class="version" title="Bundle ID: com.example.znanium"><span class="version__id">com.example.znanium</span><span class="version__ts">0.0.4</span></div></div><div class="app__header__menu"><button type="button" class="app__header__menu__toggler" title="Поиск по подпискам" aria-label="Поиск по подпискам" aria-haspopup="dialog"><span class="icon icon--search"></span></button><button type="button" class="app__header__menu__toggler" title="Меню профиля" aria-label="Меню профиля"><span class="icon icon--person"></span></button><dialog class="app__header__menu__drop"><a href="/zn-test/pages/app/profile/index.html" class="app__header__menu__drop__item"><span class="icon icon--person"></span>Профиль</a><a href="/zn-test/pages/app/main/index.html" class="app__header__menu__drop__item"><span class="icon icon--horizontal_split"></span>Подписки</a><a href="/zn-test/pages/app/settings/index.html" class="app__header__menu__drop__item"><span class="icon icon--gear"></span>Настройки</a><a href="/zn-test/pages/app/about/index.html" class="app__header__menu__drop__item"><span class="icon icon--info"></span>О приложении</a><button type="button" class="app__header__menu__drop__item"><span class="icon icon--logout"></span>Выход</button></dialog></div></div></div></header><div class="page"><div class="page__inner"><main class="page__content"><div class="generic"><form class="form"><div class="form__row"> <div class="form__item"> <fieldset class="form__element-group"><legend> Тема</legend><div class="form__element-group__items"><label class="custom-radio"><input type="radio" name="theme" checked/><span> Светлая </span></label><label class="custom-radio"><input type="radio" name="theme"/><span> Темная </span></label></div></fieldset> </div> </div><div class="form__row"> <div class="form__item"> <fieldset class="form__element-group"><legend> Направление листания в ридере</legend><div class="form__element-group__items"><label class="custom-radio"><input type="radio" name="direction" checked/><span> Вертикальное </span></label><label class="custom-radio"><input type="radio" name="direction"/><span> Горизонтальное </span></label></div></fieldset> </div> </div><div class="form__row"> <div class="form__item"> <fieldset class="form__element-group"><legend> Сохранять книгу при чтении</legend><div class="form__element-group__items"><div class="text">Если включено, просмотренные страницы сохраняются на устройстве, чтобы при повторном открытии они подгружались быстрее.</div><label class="custom-radio"><input type="radio" name="cacheWhileReading" checked/><span> Да </span></label><label class="custom-radio"><input type="radio" name="cacheWhileReading"/><span> Нет </span></label></div></fieldset> </div> </div></form><div class="text"><button type="button" class="button button--secondary">Проверить обновления</button><hr/><button type="button" class="button button--secondary">Очистить кэш просмотра</button><hr/><button type="button" class="button button--secondary">Удалить сохраненные</button></div></div></main></div></div><div class="app__panel"><div class="container"><div class="app__panel__inner"><a href class="app__panel__item"><span class="icon icon--book"></span><span class="app__panel__item__caption">Главная</span></a><a href class="app__panel__item"><span class="icon icon--favorite"></span><span class="app__panel__item__caption">Избранное</span></a><a href class="app__panel__item"><span class="icon icon--download"></span><span class="app__panel__item__caption">На устройстве</span></a><a href class="app__panel__item"><span class="icon icon--bookmark"></span><span class="app__panel__item__caption">Закладки</span></a><a href class="app__panel__item"><span class="icon icon--history"></span><span class="app__panel__item__caption">История</span></a></div></div></div></body></html>
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta charset="UTF-8" />
+		<meta http-equiv="x-ua-compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="apple-touch-icon" sizes="180x180" href="/zn-test/assets/static/favicon/apple-touch-icon.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="/zn-test/assets/static/favicon/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="/zn-test/assets/static/favicon/favicon-16x16.png" />
+		<title>Znanium Demo</title>
+		<link href="../../_app/immutable/assets/0.dF-w03pv.css" rel="stylesheet" />
+	</head>
+
+	<body>
+		<div style="display: contents">
+			<header class="app__header">
+				<div class="container">
+					<div class="app__header__inner">
+						<div class="app__header__item">
+							<div class="app__header__logo app__header__logo--compact">
+								<svg viewBox="0 0 24 24" class="logo" tabindex="-1" aria-hidden="true">
+									<use href="/zn-test/_app/immutable/assets/logo-compact.C5x7zq5F.svg#self" tabindex="-1"></use>
+								</svg>
+							</div>
+						</div>
+						<div class="app__header__item"><h1 class="app__header__title">Настройки</h1></div>
+						<div class="app__header__menu">
+							<button
+								type="button"
+								class="app__header__menu__toggler"
+								title="Поиск по подпискам"
+								aria-label="Поиск по подпискам"
+								aria-haspopup="dialog"
+							>
+								<span class="icon icon--search" aria-hidden="true"></span>
+							</button>
+							<button type="button" class="app__header__menu__toggler" title="Меню профиля" aria-label="Меню профиля">
+								<span class="icon icon--person" aria-hidden="true"></span>
+							</button>
+							<dialog class="app__header__menu__drop">
+								<a href="/app/profile" class="app__header__menu__drop__item">
+									<span class="icon icon--person" aria-hidden="true"></span>
+									Профиль
+								</a>
+								<a href="/app/main" class="app__header__menu__drop__item">
+									<span class="icon icon--horizontal_split" aria-hidden="true"></span>
+									Подписки
+								</a>
+								<a href="/app/settings" class="app__header__menu__drop__item">
+									<span class="icon icon--gear" aria-hidden="true"></span>
+									Настройки
+								</a>
+								<a href="/app/about" class="app__header__menu__drop__item">
+									<span class="icon icon--info" aria-hidden="true"></span>
+									О приложении
+								</a>
+								<button type="button" class="app__header__menu__drop__item">
+									<span class="icon icon--logout" aria-hidden="true"></span>
+									Выход
+								</button>
+							</dialog>
+						</div>
+						<div class="app__header__item">
+							<button
+								type="button"
+								class="app__network-switch app__network-switch--online"
+								title="Онлайн"
+								role="switch"
+								aria-checked="true"
+								aria-label="Онлайн"
+							>
+								<span class="app__network-switch__track">
+									<span class="app__network-switch__thumb">
+										<span class="icon icon--android_wifi_3_bar" aria-hidden="true"></span>
+									</span>
+								</span>
+							</button>
+						</div>
+					</div>
+				</div>
+			</header>
+			<div class="page">
+				<div class="page__inner">
+					<main class="page__content">
+						<div class="generic">
+							<form class="form">
+								<div class="form__row">
+									<div class="form__item">
+										<fieldset class="form__element-group form__element-group--rounded form__element-group--large">
+											<legend>
+												Сеть
+												<span class="icon icon--help" aria-hidden="true"></span>
+											</legend>
+											<div class="form__element-group__items">
+												<div class="app__network-switch-demo">
+													<div class="app__network-switch-demo__item">
+														<button
+															type="button"
+															class="app__network-switch app__network-switch--online"
+															title="Онлайн"
+															role="switch"
+															aria-checked="true"
+															aria-label="Онлайн"
+														>
+															<span class="app__network-switch__track">
+																<span class="app__network-switch__thumb">
+																	<span class="icon icon--android_wifi_3_bar" aria-hidden="true"></span>
+																</span>
+															</span>
+														</button>
+														<span>Онлайн</span>
+													</div>
+													<div class="app__network-switch-demo__item">
+														<button
+															type="button"
+															class="app__network-switch app__network-switch--degraded"
+															title="Плохая сеть"
+															role="switch"
+															aria-checked="true"
+															aria-label="Плохая сеть"
+														>
+															<span class="app__network-switch__track">
+																<span class="app__network-switch__thumb">
+																	<span class="icon icon--android_wifi_3_bar_alert" aria-hidden="true"></span>
+																</span>
+															</span>
+														</button>
+														<span>Плохая сеть</span>
+													</div>
+													<div class="app__network-switch-demo__item">
+														<button
+															type="button"
+															class="app__network-switch app__network-switch--offline"
+															title="Офлайн"
+															role="switch"
+															aria-checked="false"
+															aria-label="Офлайн"
+														>
+															<span class="app__network-switch__track">
+																<span class="app__network-switch__thumb">
+																	<span class="icon icon--android_wifi_3_bar_off" aria-hidden="true"></span>
+																</span>
+															</span>
+														</button>
+														<span>Офлайн</span>
+													</div>
+													<div class="app__network-switch-demo__item">
+														<span
+															class="app__network-switch app__network-switch--unavailable"
+															title="Онлайн недоступен"
+															role="img"
+															aria-label="Онлайн недоступен"
+														>
+															<span class="app__network-switch__track">
+																<span class="app__network-switch__thumb">
+																	<span class="icon icon--android_wifi_3_bar_lock" aria-hidden="true"></span>
+																</span>
+																<span class="app__network-switch__status" aria-hidden="true">
+																	<span class="icon icon--lock" aria-hidden="true"></span>
+																</span>
+															</span>
+														</span>
+														<span>Онлайн недоступен</span>
+													</div>
+												</div>
+											</div>
+										</fieldset>
+									</div>
+								</div>
+								<div class="form__row">
+									<div class="form__item">
+										<fieldset class="form__element-group form__element-group--rounded form__element-group--large">
+											<legend>Тема</legend>
+											<div class="form__element-group__items">
+												<label class="custom-radio">
+													<input type="radio" name="theme" value="light" checked="" />
+													<span>Светлая</span>
+												</label>
+												<label class="custom-radio">
+													<input type="radio" name="theme" value="dark" />
+													<span>Темная</span>
+												</label>
+											</div>
+										</fieldset>
+									</div>
+								</div>
+								<div class="form__row">
+									<div class="form__item">
+										<fieldset class="form__element-group form__element-group--rounded form__element-group--large">
+											<legend>Направление листания в ридере</legend>
+											<div class="form__element-group__items">
+												<label class="custom-radio">
+													<input type="radio" name="direction" value="vertical" checked="" />
+													<span>Вертикальное</span>
+												</label>
+												<label class="custom-radio">
+													<input type="radio" name="direction" value="horizontal" />
+													<span>Горизонтальное</span>
+												</label>
+											</div>
+										</fieldset>
+									</div>
+								</div>
+								<div class="form__row">
+									<div class="form__item">
+										<fieldset class="form__element-group form__element-group--rounded form__element-group--large">
+											<legend>Сохранять книгу при чтении</legend>
+											<div class="form__element-group__items">
+												<div class="text">
+													Если включено, просмотренные страницы сохраняются на устройстве, чтобы при повторном открытии
+													они подгружались быстрее. Это не то же самое, что полная офлайн-загрузка книги с карточки:
+													браузер или система могут удалить такие данные в любой момент без уведомления, когда
+													потребуется место или по своим правилам хранения. Кроме того, такие страницы автоматически
+													удаляются через 7 суток после последней записи в кэш (полные офлайн-копии не затрагиваются).
+												</div>
+												<label class="custom-radio">
+													<input type="radio" name="cacheWhileReading" value="yes" checked="" />
+													<span>Да</span>
+												</label>
+												<label class="custom-radio">
+													<input type="radio" name="cacheWhileReading" value="no" />
+													<span>Нет</span>
+												</label>
+											</div>
+										</fieldset>
+									</div>
+								</div>
+							</form>
+							<div class="text">
+								<button type="button" class="button button--secondary button--rounded">Проверить обновления</button>
+								<hr />
+								<button type="button" class="button button--secondary button--rounded">Очистить кэш просмотра</button>
+								<hr />
+								<button type="button" class="button button--secondary button--rounded">Удалить сохраненные</button>
+							</div>
+						</div>
+					</main>
+				</div>
+			</div>
+			<div class="app__panel">
+				<div class="container">
+					<div class="app__panel__inner">
+						<a href="/app/main" class="app__panel__item">
+							<span class="icon icon--book" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">Главная</span>
+						</a>
+						<a href="/app/shelves" class="app__panel__item">
+							<span class="icon icon--favorite" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">Избранное</span>
+						</a>
+						<a href="/app/saved" class="app__panel__item">
+							<span class="icon icon--download" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">На устройстве</span>
+						</a>
+						<a href="/app/bookmarks" class="app__panel__item">
+							<span class="icon icon--bookmark" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">Закладки</span>
+						</a>
+						<a href="/app/history" class="app__panel__item">
+							<span class="icon icon--history" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">История</span>
+						</a>
+					</div>
+				</div>
+			</div>
+			<aside class="app__dev-version" aria-hidden="true" title="Bundle ID: com.example.znanium">
+				<span class="app__dev-version__id">com.example.znanium</span>
+				<span class="app__dev-version__ts">0.0.4</span>
+			</aside>
+		</div>
+		<script
+			type="module"
+			src="/zn-test/assets/script/script.js"
+			data-site-bundle="/zn-test/assets/script/script.js"
+		></script>
+	</body>
+</html>

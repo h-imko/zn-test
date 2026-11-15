@@ -1,1 +1,247 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><link rel="stylesheet" href="/zn-test/assets/style/style.css"/><link rel="apple-touch-icon" sizes="180x180" href="/zn-test/assets/static/favicon/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/zn-test/assets/static/favicon/favicon-32x32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/zn-test/assets/static/favicon/favicon-16x16.png"/><script src="/zn-test/assets/script/script.js" defer></script><title>Helloworld</title></head><body><header class="app__header"><div class="container"><div class="app__header__inner"><div class="app__header__item"><div class="app__header__brand"><div class="app__header__logo app__header__logo--compact"><svg class="logo" tabindex="-1"><use href="/zn-test/assets/static/img/logo-compact.svg#self" tabIndex="-1"></use></svg></div></div></div><div class="app__header__item"><h1 class="app__header__title">Закладки</h1></div><div class="app__header__item"><div class="version" title="Bundle ID: com.example.znanium"><span class="version__id">com.example.znanium</span><span class="version__ts">0.0.4</span></div></div><div class="app__header__menu"><button type="button" class="app__header__menu__toggler" title="Поиск по подпискам" aria-label="Поиск по подпискам" aria-haspopup="dialog"><span class="icon icon--search"></span></button><button type="button" class="app__header__menu__toggler" title="Меню профиля" aria-label="Меню профиля"><span class="icon icon--person"></span></button><dialog class="app__header__menu__drop"><a href="/zn-test/pages/app/profile/index.html" class="app__header__menu__drop__item"><span class="icon icon--person"></span>Профиль</a><a href="/zn-test/pages/app/main/index.html" class="app__header__menu__drop__item"><span class="icon icon--horizontal_split"></span>Подписки</a><a href="/zn-test/pages/app/settings/index.html" class="app__header__menu__drop__item"><span class="icon icon--gear"></span>Настройки</a><a href="/zn-test/pages/app/about/index.html" class="app__header__menu__drop__item"><span class="icon icon--info"></span>О приложении</a><button type="button" class="app__header__menu__drop__item"><span class="icon icon--logout"></span>Выход</button></dialog></div></div></div></header><div class="page"><div class="page__inner"><main class="page__content"><div class="generic"><div class="generic__header"><div class="generic__header__extra">Синхронизировано с вашими закладками на сайте znanium.ru</div></div><div class="placeholder-owl"><img src="/assets/static/img/owl/2.webp" alt/><div class="placeholder-owl__title">Сохраните важные места</div><div class="placeholder-owl__text">Добавляйте закладки во время чтения, чтобы быстро возвращаться к нужным местам.</div></div></div></main></div></div><div class="app__panel"><div class="container"><div class="app__panel__inner"><a href class="app__panel__item"><span class="icon icon--book"></span><span class="app__panel__item__caption">Главная</span></a><a href class="app__panel__item"><span class="icon icon--favorite"></span><span class="app__panel__item__caption">Избранное</span></a><a href class="app__panel__item"><span class="icon icon--download"></span><span class="app__panel__item__caption">На устройстве</span></a><a href class="app__panel__item"><span class="icon icon--bookmark"></span><span class="app__panel__item__caption">Закладки</span></a><a href class="app__panel__item"><span class="icon icon--history"></span><span class="app__panel__item__caption">История</span></a></div></div></div></body></html>
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta charset="UTF-8" />
+		<meta http-equiv="x-ua-compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="apple-touch-icon" sizes="180x180" href="/zn-test/assets/static/favicon/apple-touch-icon.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="/zn-test/assets/static/favicon/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="/zn-test/assets/static/favicon/favicon-16x16.png" />
+		<title>Znanium Demo</title>
+		<link href="../../_app/immutable/assets/0.dF-w03pv.css" rel="stylesheet" />
+	</head>
+
+	<body>
+		<div style="display: contents">
+			<header class="app__header">
+				<div class="container">
+					<div class="app__header__inner">
+						<div class="app__header__item">
+							<div class="app__header__logo app__header__logo--compact">
+								<svg viewBox="0 0 24 24" class="logo" tabindex="-1" aria-hidden="true">
+									<use href="/zn-test/_app/immutable/assets/logo-compact.C5x7zq5F.svg#self" tabindex="-1"></use>
+								</svg>
+							</div>
+						</div>
+						<div class="app__header__item"><h1 class="app__header__title">Закладки</h1></div>
+						<div class="app__header__menu">
+							<button
+								type="button"
+								class="app__header__menu__toggler"
+								title="Поиск по подпискам"
+								aria-label="Поиск по подпискам"
+								aria-haspopup="dialog"
+							>
+								<span class="icon icon--search" aria-hidden="true"></span>
+							</button>
+							<button type="button" class="app__header__menu__toggler" title="Меню профиля" aria-label="Меню профиля">
+								<span class="icon icon--person" aria-hidden="true"></span>
+							</button>
+							<dialog class="app__header__menu__drop">
+								<a href="/app/profile" class="app__header__menu__drop__item">
+									<span class="icon icon--person" aria-hidden="true"></span>
+									Профиль
+								</a>
+								<a href="/app/main" class="app__header__menu__drop__item">
+									<span class="icon icon--horizontal_split" aria-hidden="true"></span>
+									Подписки
+								</a>
+								<a href="/app/settings" class="app__header__menu__drop__item">
+									<span class="icon icon--gear" aria-hidden="true"></span>
+									Настройки
+								</a>
+								<a href="/app/about" class="app__header__menu__drop__item">
+									<span class="icon icon--info" aria-hidden="true"></span>
+									О приложении
+								</a>
+								<button type="button" class="app__header__menu__drop__item">
+									<span class="icon icon--logout" aria-hidden="true"></span>
+									Выход
+								</button>
+							</dialog>
+						</div>
+						<div class="app__header__item">
+							<button
+								type="button"
+								class="app__network-switch app__network-switch--online"
+								title="Онлайн"
+								role="switch"
+								aria-checked="true"
+								aria-label="Онлайн"
+							>
+								<span class="app__network-switch__track">
+									<span class="app__network-switch__thumb">
+										<span class="icon icon--android_wifi_3_bar" aria-hidden="true"></span>
+									</span>
+								</span>
+							</button>
+						</div>
+					</div>
+				</div>
+			</header>
+			<div class="page">
+				<div class="page__inner">
+					<main class="page__content">
+						<div class="generic">
+							<div class="generic__header">
+								<div class="generic__header__extra">Синхронизировано с вашими закладками на сайте znanium.ru</div>
+							</div>
+							<div class="simplebooks simplebooks--rounded">
+								<div class="simplebooks__group">
+									<div class="simplebooks__group__books">
+										<div class="simplebook">
+											<a href="/" class="simplebook__cover">
+												<img
+													src="/zn-test/_app/immutable/assets/6.DuPntx31.webp"
+													alt="Государственное регулирование торговой деятельности"
+												/>
+											</a>
+											<span class="simplebook__external">
+												<span class="icon icon--open_in_new" aria-hidden="true"></span>
+											</span>
+											<a href="/" class="simplebook__title">Государственное регулирование торговой деятельности</a>
+											<div class="simplebook__bookmarks">
+												<div class="simplebook__bookmark">
+													<a href="/" class="simplebook__bookmark__text" title="Перейти к закладке">
+														Важный фрагмент для подготовки к семинару
+													</a>
+													<div class="simplebook__bookmark__info">
+														<a href="/" class="simplebook__bookmark__page" title="Перейти к странице">
+															<em>Стр.</em>
+															123
+														</a>
+														<time class="date">25 декабря 2024 г.</time>
+														<time class="time">16:17</time>
+													</div>
+													<div class="simplebook__bookmark__actions">
+														<button
+															type="button"
+															class="simplebook__bookmark__action"
+															title="Редактировать закладку"
+															aria-label="Редактировать закладку"
+														>
+															<span class="icon icon--edit" aria-hidden="true"></span>
+														</button>
+														<button
+															type="button"
+															class="simplebook__bookmark__action"
+															title="Удалить закладку"
+															aria-label="Удалить закладку"
+														>
+															<span class="icon icon--delete" aria-hidden="true"></span>
+														</button>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="simplebook simplebook--no-access">
+											<div class="simplebook__labels">
+												<span class="labels">
+													<span class="label label--alt1"><span>Нет доступа</span></span>
+												</span>
+											</div>
+											<a href="/" class="simplebook__cover">
+												<img src="/zn-test/_app/immutable/assets/6.DuPntx31.webp" alt="Череп Бетховена" />
+											</a>
+											<a href="/" class="simplebook__title">Череп Бетховена</a>
+										</div>
+									</div>
+								</div>
+							</div>
+							<nav class="pagination pagination--rounded">
+								<button
+									type="button"
+									class="pagination__item"
+									title="Перейти на страницу 1"
+									aria-label="Перейти на страницу 1"
+								>
+									1
+								</button>
+								<span class="pagination__item">...</span>
+								<button
+									type="button"
+									class="pagination__item"
+									title="Перейти на страницу 6"
+									aria-label="Перейти на страницу 6"
+								>
+									6
+								</button>
+								<button
+									type="button"
+									class="pagination__item"
+									title="Перейти на страницу 7"
+									aria-label="Перейти на страницу 7"
+								>
+									7
+								</button>
+								<span class="pagination__item is-active">8</span>
+								<button
+									type="button"
+									class="pagination__item"
+									title="Перейти на страницу 9"
+									aria-label="Перейти на страницу 9"
+								>
+									9
+								</button>
+								<button
+									type="button"
+									class="pagination__item"
+									title="Перейти на страницу 10"
+									aria-label="Перейти на страницу 10"
+								>
+									10
+								</button>
+								<span class="pagination__item">...</span>
+								<button
+									type="button"
+									class="pagination__item"
+									title="Перейти на страницу 1021"
+									aria-label="Перейти на страницу 1021"
+								>
+									1021
+								</button>
+							</nav>
+						</div>
+					</main>
+				</div>
+			</div>
+			<div class="app__panel">
+				<div class="container">
+					<div class="app__panel__inner">
+						<a href="/app/main" class="app__panel__item">
+							<span class="icon icon--book" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">Главная</span>
+						</a>
+						<a href="/app/shelves" class="app__panel__item">
+							<span class="icon icon--favorite" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">Избранное</span>
+						</a>
+						<a href="/app/saved" class="app__panel__item">
+							<span class="icon icon--download" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">На устройстве</span>
+						</a>
+						<a href="/app/bookmarks" class="app__panel__item">
+							<span class="icon icon--bookmark" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">Закладки</span>
+						</a>
+						<a href="/app/history" class="app__panel__item">
+							<span class="icon icon--history" aria-hidden="true"></span>
+							<span class="app__panel__item__caption">История</span>
+						</a>
+					</div>
+				</div>
+			</div>
+			<aside class="app__dev-version" aria-hidden="true" title="Bundle ID: com.example.znanium">
+				<span class="app__dev-version__id">com.example.znanium</span>
+				<span class="app__dev-version__ts">0.0.4</span>
+			</aside>
+		</div>
+		<script
+			type="module"
+			src="/zn-test/assets/script/script.js"
+			data-site-bundle="/zn-test/assets/script/script.js"
+		></script>
+	</body>
+</html>
