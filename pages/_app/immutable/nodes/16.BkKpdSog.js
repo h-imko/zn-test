@@ -1,0 +1,1 @@
+import"../chunks/CEWd3Tz8.js";import{t as e}from"../chunks/TGvtDZ6h.js";import{t}from"../chunks/7Az4QEGo.js";import{t as n}from"../chunks/B687LlK9.js";function r(r){e(r,{aside:!0,breadcrumbs:!0,children:(e,r)=>{n(e,{title:`Смена пароля`,children:(e,n)=>{t(e,{slim:!0,controls:{submit:`Сохранить`}})},$$slots:{default:!0}})},$$slots:{default:!0}})}export{r as component};

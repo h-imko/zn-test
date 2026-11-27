@@ -10,7 +10,7 @@
 		<link rel="icon" type="image/png" sizes="32x32" href="/zn-test/assets/static/favicon/favicon-32x32.png" />
 		<link rel="icon" type="image/png" sizes="16x16" href="/zn-test/assets/static/favicon/favicon-16x16.png" />
 		<title>Znanium Demo</title>
-		<link href="../../_app/immutable/assets/0.dF-w03pv.css" rel="stylesheet" />
+		<link href="../../_app/immutable/assets/0.CktC91Gq.css" rel="stylesheet" />
 	</head>
 
 	<body>
@@ -20,28 +20,28 @@
 					<main class="page__content">
 						<div class="app__reader">
 							<div class="app__reader__topbar">
-								<div class="app__reader__topbar-inner">
-									<button type="button" class="button-text app__reader__back-button" title="Назад">
+								<div class="app__reader__topbar__inner">
+									<button type="button" class="app__reader__back-button" title="Назад">
 										<span class="icon icon--chevron_left" aria-hidden="true"></span>
 										<span class="app__reader__back-label">Назад</span>
 									</button>
-									<div class="app__reader__topbar-actions" aria-label="Панели документа">
-										<button type="button" class="button-text" title="Закладки">
+									<div class="app__reader__topbar__actions" aria-label="Панели документа">
+										<button type="button" class="button-text button-text--touch" title="Закладки">
 											<span class="icon icon--bookmark" aria-hidden="true"></span>
 										</button>
-										<button type="button" class="button-text" title="Поиск">
+										<button type="button" class="button-text button-text--touch" title="Поиск">
 											<span class="icon icon--search" aria-hidden="true"></span>
 										</button>
-										<button type="button" class="button-text" title="Оглавление">
+										<button type="button" class="button-text button-text--touch" title="Оглавление">
 											<span class="icon icon--list_alt" aria-hidden="true"></span>
 										</button>
-										<button type="button" class="button-text" title="Дзен-режим">
+										<button type="button" class="button-text button-text--touch" title="Дзен-режим">
 											<span class="icon icon--fullscreen" aria-hidden="true"></span>
 										</button>
 										<div class="app__reader__tools-menu">
 											<button
 												type="button"
-												class="button-text app__reader__tools-menu__toggler"
+												class="app__reader__tools-menu__toggler"
 												title="Меню документа"
 												aria-label="Меню документа"
 												aria-haspopup="menu"
@@ -78,24 +78,32 @@
 								</div>
 							</div>
 							<div class="app__reader__bottombar">
-								<div class="app__reader__bottombar-inner">
+								<div class="app__reader__bottombar__inner">
 									<div class="app__reader__zoom-controls" aria-label="Масштаб страницы">
-										<button type="button" class="button-text" title="Уменьшить масштаб">
+										<button type="button" class="button-text button-text--touch" title="Уменьшить масштаб">
 											<span class="icon icon--remove" aria-hidden="true"></span>
 										</button>
-										<button type="button" class="button-text" title="Увеличить масштаб">
+										<button type="button" class="button-text button-text--touch" title="Увеличить масштаб">
 											<span class="icon icon--add" aria-hidden="true"></span>
 										</button>
-										<button type="button" class="button-text" title="Подогнать по высоте страницы">
+										<button type="button" class="button-text button-text--touch" title="Подогнать по высоте страницы">
 											<span class="icon icon--fit_page_height" aria-hidden="true"></span>
 										</button>
-										<button type="button" class="button-text" title="Подогнать по ширине страницы">
+										<button type="button" class="button-text button-text--touch" title="Подогнать по ширине страницы">
 											<span class="icon icon--fit_page_width" aria-hidden="true"></span>
 										</button>
 									</div>
 									<div class="app__reader__page-controls">
-										<div class="input input--small input--rounded app__reader__page-input">
-											<input type="text" inputmode="numeric" autocomplete="off" aria-label="Номер страницы" value="1" />
+										<div class="app__reader__page-input">
+											<div class="input input--small input--rounded">
+												<input
+													type="text"
+													inputmode="numeric"
+													autocomplete="off"
+													aria-label="Номер страницы"
+													value="1"
+												/>
+											</div>
 										</div>
 										<span class="app__reader__page-total" aria-hidden="true">/ 321</span>
 									</div>
@@ -104,14 +112,14 @@
 						</div>
 						<dialog
 							id="app__reader__panel"
-							class="app__reader__panel-dialog"
-							aria-labelledby="app__reader__panel-title"
+							class="app__reader__panel__dialog"
+							aria-labelledby="app__reader__panel__title"
 							open=""
 						>
 							<div class="app__reader__panel" role="document">
 								<div class="app__reader__panel__head">
-									<h2 id="app__reader__panel-title" class="app__reader__panel__title">Закладки</h2>
-									<div class="app__reader__panel__head-actions">
+									<h2 id="app__reader__panel__title" class="app__reader__panel__title">Закладки</h2>
+									<div class="app__reader__panel__head__actions">
 										<button type="button" class="app__reader__panel__close" title="Закрыть" aria-label="Закрыть">
 											<span class="icon icon--close" aria-hidden="true"></span>
 										</button>
@@ -119,7 +127,9 @@
 								</div>
 								<div class="app__reader__panel__body">
 									<div class="app__reader__panel__add-bookmark">
-										<button type="button" class="button button--accent button--rounded">Добавить закладку</button>
+										<button type="button" class="button button--accent button--rounded button--fluid">
+											Добавить закладку
+										</button>
 									</div>
 									<ul class="app__reader__panel__list">
 										<li class="app__reader__panel__item">

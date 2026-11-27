@@ -1,0 +1,1 @@
+import{M as e,X as t,b as n,j as r,n as i,r as a}from"./CEWd3Tz8.js";import{x as o}from"./TGvtDZ6h.js";var s=new Set([`$$slots`,`$$events`,`$$legacy`]);function c(c,l){let u=i(l,s);var d=e(),f=t(d);n(f,()=>o,(e,t)=>{t(e,a(()=>u))}),r(c,d)}export{c as t};
