@@ -1,0 +1,1 @@
+import"../chunks/CEWd3Tz8.js";import"../chunks/C2NTIQhu.js";import{t as e}from"../chunks/Btj1zMhD.js";import{t}from"../chunks/DIhLx9OQ.js";import{t as n}from"../chunks/AkJZ8zlz.js";function r(r){n(r,{aside:!0,search:!0,children:(n,r)=>{t(n,{title:`Специализированные коллекции`,children:(t,n)=>{e(t,{})},$$slots:{default:!0}})},$$slots:{default:!0}})}export{r as component};

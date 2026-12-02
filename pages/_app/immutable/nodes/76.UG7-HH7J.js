@@ -1,0 +1,1 @@
+import"../chunks/CEWd3Tz8.js";import"../chunks/C2NTIQhu.js";import{t as e}from"../chunks/DIhLx9OQ.js";import{t}from"../chunks/CFJNUGD5.js";import{t as n}from"../chunks/AkJZ8zlz.js";function r(r){n(r,{aside:!0,breadcrumbs:!0,search:!0,children:(n,r)=>{e(n,{title:`Журналы`,children:(e,n)=>{t(e,{})},$$slots:{default:!0}})},$$slots:{default:!0}})}export{r as component};

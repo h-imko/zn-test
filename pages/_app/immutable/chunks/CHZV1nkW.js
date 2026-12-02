@@ -1,1 +1,0 @@
-import{t as e}from"./CEWd3Tz8.js";import{E as t}from"./TGvtDZ6h.js";function n(n,r){let i=e(r,`text`,3,`Здесь пока ничего нет :(`),a=e(r,`variant`,3,`default`);t(n,{get text(){return i()},get variant(){return a()}})}export{n as t};

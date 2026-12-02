@@ -1,0 +1,1 @@
+import"../chunks/CEWd3Tz8.js";import"../chunks/C2NTIQhu.js";import{t as e}from"../chunks/BlCqzVJZ.js";import{t}from"../chunks/AkJZ8zlz.js";function n(n){t(n,{breadcrumbs:!0,aside:!0,children:(t,n)=>{e(t,{isDetail:!0,isMagazine:!0})},$$slots:{default:!0}})}export{n as component};

@@ -1,0 +1,1 @@
+import"../chunks/CEWd3Tz8.js";import"../chunks/C2NTIQhu.js";import{t as e}from"../chunks/DIhLx9OQ.js";import{t}from"../chunks/AkJZ8zlz.js";import{t as n}from"../chunks/DRhrkGAW.js";function r(r){t(r,{aside:!0,breadcrumbs:!0,search:!0,children:(t,r)=>{e(t,{children:(e,t)=>{n(e,{})},$$slots:{default:!0}})},$$slots:{default:!0}})}export{r as component};

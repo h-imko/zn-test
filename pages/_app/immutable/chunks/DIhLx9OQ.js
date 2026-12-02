@@ -1,0 +1,1 @@
+import{t as e}from"./CEWd3Tz8.js";import{P as t}from"./AkJZ8zlz.js";function n(n,r){let i=e(r,`title`,3,``),a=e(r,`flex`,3,!1);t(n,{get title(){return i()},get extra(){return r.p},get headerFlex(){return a()},get children(){return r.children}})}export{n as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./CEWd3Tz8.js";import{gt as t}from"./AkJZ8zlz.js";function n(n,r){let i=e(r,`title`,3,``),a=e(r,`toggler`,3,``),o=e(r,`titleHref`,3,`#`);t(n,{get title(){return i()},get toggler(){return a()},get titleHref(){return o()},get children(){return r.children}})}export{n as t};

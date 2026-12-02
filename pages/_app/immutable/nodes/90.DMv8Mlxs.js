@@ -1,1 +1,0 @@
-import"../chunks/CEWd3Tz8.js";import{t as e}from"../chunks/TGvtDZ6h.js";import{t}from"../chunks/B687LlK9.js";import{t as n}from"../chunks/D5KpzlXi.js";function r(r){e(r,{aside:!0,breadcrumbs:!0,search:!0,children:(e,r)=>{t(e,{title:`Коллекции`,children:(e,t)=>{n(e,{})},$$slots:{default:!0}})},$$slots:{default:!0}})}export{r as component};

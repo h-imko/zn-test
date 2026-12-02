@@ -1,1 +1,0 @@
-import{t as e}from"./CEWd3Tz8.js";import{B as t}from"./TGvtDZ6h.js";function n(n,r){let i=e(r,`checked`,3,!1),a=e(r,`required`,3,!1);t(n,{get label(){return r.label},get checked(){return i()},get required(){return a()},get value(){return r.value},get name(){return r.name}})}export{n as t};

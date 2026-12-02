@@ -1,0 +1,1 @@
+import{$ as e,at as t,ot as n,t as r}from"./CEWd3Tz8.js";import{M as i}from"./AkJZ8zlz.js";function a(a,o){n(o,!0);let s=r(o,`value`,31,()=>e([]));i(a,{get startOptions(){return o.startOptions},get multiple(){return o.multiple},get label(){return o.label},get fetchSuggestions(){return o.fetchSuggestions},get value(){return s()},set value(e){s(e)}}),t()}export{a as t};

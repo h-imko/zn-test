@@ -1,1 +1,0 @@
-import"../chunks/CEWd3Tz8.js";import{t as e}from"../chunks/TGvtDZ6h.js";import{t}from"../chunks/B687LlK9.js";import{t as n}from"../chunks/LtLQaDCH.js";function r(r){e(r,{aside:!0,breadcrumbs:!0,children:(e,r)=>{t(e,{title:`История чтения`,children:(e,t)=>{n(e,{time:!0,title:!0})},$$slots:{default:!0}})},$$slots:{default:!0}})}export{r as component};

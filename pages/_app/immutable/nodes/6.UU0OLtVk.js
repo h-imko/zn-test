@@ -1,0 +1,1 @@
+import"../chunks/CEWd3Tz8.js";import"../chunks/C2NTIQhu.js";import{t as e}from"../chunks/DIhLx9OQ.js";import{t}from"../chunks/AkJZ8zlz.js";import{t as n}from"../chunks/Bg6TQO1D.js";function r(r){t(r,{aside:!0,breadcrumbs:!0,children:(t,r)=>{e(t,{title:`Филиалы`,children:(e,t)=>{n(e,{small:!0})},$$slots:{default:!0}})},$$slots:{default:!0}})}export{r as component};

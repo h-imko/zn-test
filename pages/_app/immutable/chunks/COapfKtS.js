@@ -1,1 +1,0 @@
-import{t as e}from"./CEWd3Tz8.js";import{D as t}from"./TGvtDZ6h.js";function n(n,r){let i=e(r,`currentPage`,3,8),a=e(r,`pageCount`,3,1021),o=e(r,`gotoPage`,3,()=>{});t(n,{get currentPage(){return i()},get pageCount(){return a()},get gotoPage(){return o()}})}export{n as t};
