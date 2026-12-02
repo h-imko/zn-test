@@ -1,0 +1,1 @@
+var e=[{id:`excel`,links:[{label:`Excel`,href:`#`}]},{id:`rusmarc-1`,name:`RUSMARC .iso`,links:[{label:`win-1251`,href:`#`},{label:`UTF-8`,href:`#`}]},{id:`rusmarc-2`,name:`RUSMARC .iso`,links:[{label:`win-1251`,href:`#`},{label:`UTF-8`,href:`#`}]},{id:`rusmarc-3`,name:`RUSMARC .iso`,links:[{label:`win-1251`,href:`#`},{label:`UTF-8`,href:`#`}]}];export{e as t};

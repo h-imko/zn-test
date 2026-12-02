@@ -1,0 +1,1 @@
+import{E as e,N as t,Y as n,ft as r,j as i,lt as a}from"./CEWd3Tz8.js";var o=t(`<div class="manual"><!></div>`);function s(t,s){var c=o(),l=n(c);e(l,()=>s.children??r),a(c),i(t,c)}export{s as t};
